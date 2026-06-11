@@ -469,7 +469,7 @@ def create_chart_card(title: str, subtitle: str, graph_id: str = None, figure: g
             figure=figure or empty_figure("Run an experiment to populate this chart."),
             config=plot_config(),
             className="chart-graph",
-            style={"height": f"{graph_height}px"},
+            style={"--graph-height": f"{graph_height}px"},
         )
     return html.Div(
         className="panel chart-card",
