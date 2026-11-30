@@ -2,6 +2,8 @@
 
 Interactive Dash dashboard for exploring how sorting algorithms behave across different input patterns and array sizes. The app pairs theoretical complexity curves with measured runtime, merge-cost instrumentation, comparative charts, and exportable experiment results.
 
+**[Live demo →](https://complexity-analyzer-two.vercel.app/)**
+
 ## Features
 
 - Run individual sorting experiments with generated or custom arrays.
